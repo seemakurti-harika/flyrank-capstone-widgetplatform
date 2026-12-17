@@ -1,0 +1,24 @@
+run: docker compose up --build
+seed: docker compose run --rm app python -m scripts.seed
+test: pip install -r requirements-dev.txt && pytest -q
+base_url: http://localhost:8000
+second_origin_demo_page: http://localhost:5500
+demo_credentials:            # created by the seed step (demo data only)
+  tenant_a_api_key: fw_demo_key_tenant_a   # owns widget "demo-signup"
+  tenant_b_api_key: fw_demo_key_tenant_b   # owns widget "demo-contact"
+  auth_header: "Authorization: Bearer <api key>"
+fault_injection:             # for probes 4 and 5; header X-Admin-Token: dev-admin-token
+  endpoint: POST /admin/faults
+  body_examples:
+    - {"geo_a_down": true}
+    - {"geo_a_down": true, "geo_b_down": true}
+    - {"notifier_down": true}
+endpoints:
+  - {method: GET,  path: /healthz}
+  - {method: GET,  path: /widget.js?id=demo-signup}
+  - {method: GET,  path: /widgets/demo-signup/config}
+  - {method: POST, path: /submissions, body: '{"widget_id":"demo-signup","data":{"name":"Ada","email":"ada@example.com"}}'}
+  - {method: GET,  path: /api/v1/dashboard/submissions, auth: tenant_a_api_key}
+  - {method: GET,  path: /api/v1/dashboard/stats, auth: tenant_a_api_key}
+  - {method: GET,  path: /api/v1/widgets, auth: tenant_a_api_key}
+  - {method: GET,  path: /docs}

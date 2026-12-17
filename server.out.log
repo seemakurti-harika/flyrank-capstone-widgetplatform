@@ -1,0 +1,86 @@
+INFO:     127.0.0.1:51127 - "GET /healthz HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/widgets HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51128 - "GET /api/v1/widgets HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:51128 - "POST /api/v1/widgets HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "PATCH /api/v1/widgets/bd7b540011a0 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "DELETE /api/v1/widgets/bd7b540011a0 HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:51128 - "GET /api/v1/widgets/demo-signup HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51128 - "PATCH /api/v1/widgets/demo-signup HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51128 - "DELETE /api/v1/widgets/demo-signup HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51128 - "GET /api/v1/widgets HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /widgets/demo-signup/config HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /widgets/demo-signup/config HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51128 - "GET /widget.js?id=demo-signup HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /static/widget.v1.js HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "OPTIONS /submissions HTTP/1.1" 204 No Content
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     203.0.113.1:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     203.0.113.2:0 - "POST /submissions HTTP/1.1" 400 Bad Request
+INFO:     203.0.113.3:0 - "POST /submissions HTTP/1.1" 422 Unprocessable Content
+INFO:     203.0.113.4:0 - "POST /submissions HTTP/1.1" 413 Content Too Large
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 429 Too Many Requests
+INFO:     203.0.113.6:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.5:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     203.0.113.7:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     203.0.113.8:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     203.0.113.9:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /admin/faults HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     203.0.113.10:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     203.0.113.11:0 - "POST /submissions HTTP/1.1" 201 Created
+INFO:     203.0.113.12:0 - "POST /submissions HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/submissions?widget_id=demo-signup&limit=1 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "GET /api/v1/dashboard/stats HTTP/1.1" 200 OK

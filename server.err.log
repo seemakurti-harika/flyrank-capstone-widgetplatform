@@ -1,0 +1,25 @@
+INFO:     Started server process [13148]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-12-17 12:32:12,566 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Ada\nemail: ada@example.com'
+2026-12-17 12:32:14,126 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,131 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,134 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,137 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,139 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,142 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,145 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,148 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,151 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,153 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Flood\nemail: f@x.co'
+2026-12-17 12:32:14,155 INFO notifier: EMAIL (console) to=owner@example.com subject="New submission on 'Join the Acme Coffee newsletter'" body='name: Ada\nemail: ada@example.com'
+2026-12-17 12:32:15,240 WARNING geo: geo provider mock-a failed: provider disabled (fault injection)
+2026-12-17 12:32:15,260 WARNING geo: geo provider mock-a failed: provider disabled (fault injection)
+2026-12-17 12:32:15,260 WARNING geo: geo provider mock-b failed: provider disabled (fault injection)
+2026-12-17 12:32:15,260 WARNING geo: all geo providers failed; storing submission without geo
+2026-12-17 12:32:15,705 WARNING jobs: job d99db1d0af264830a09451f73eaa1e71 (send_email) failed (attempt 1/5), retry in 2.0s: RuntimeError: simulated email outage
+2026-12-17 12:32:15,712 WARNING jobs: job 5290a1067c214481b273d315ea1693e5 (send_email) failed (attempt 1/5), retry in 2.0s: RuntimeError: simulated email outage
+2026-12-17 12:32:15,716 WARNING jobs: job 493d7338bc704c5bb16b5658c4af100f (send_email) failed (attempt 1/5), retry in 2.0s: RuntimeError: simulated email outage
+2026-12-17 12:32:15,719 WARNING jobs: job 9580f299c7fe4b898644efa4e8f61362 (send_email) failed (attempt 1/5), retry in 2.0s: RuntimeError: simulated email outage
+2026-12-17 12:32:16,815 INFO submissions: honeypot tripped for widget demo-signup

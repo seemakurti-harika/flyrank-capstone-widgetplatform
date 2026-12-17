@@ -1,0 +1,45 @@
+# One command: docker compose up --build
+# Then seed:   docker compose run --rm app python -m scripts.seed
+# Customer-site demo page: http://localhost:5500   Mail catcher UI: http://localhost:8025
+# The values below are DEMO defaults. Override with a .env file / real env vars for anything else.
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: widget
+      POSTGRES_PASSWORD: widget
+      POSTGRES_DB: widgets
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U widget -d widgets"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    volumes: [pgdata:/var/lib/postgresql/data]
+
+  mailpit:
+    image: axllent/mailpit
+    ports: ["8025:8025"]
+
+  app:
+    build: .
+    depends_on:
+      db: {condition: service_healthy}
+    ports: ["8000:8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://widget:widget@db:5432/widgets
+      PUBLIC_BASE_URL: http://localhost:8000
+      GEO_MODE: ${GEO_MODE:-mock}
+      ENABLE_FAULT_INJECTION: ${ENABLE_FAULT_INJECTION:-true}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-dev-admin-token}
+      TRUST_PROXY: ${TRUST_PROXY:-true}   # demo only: lets curl simulate client IPs via X-Forwarded-For
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      JOB_BACKOFF_BASE: ${JOB_BACKOFF_BASE:-2}
+
+  demo:   # the "customer site": same image, plain static file server on a second origin
+    build: .
+    command: python -m http.server 5500 --directory demo
+    ports: ["5500:5500"]
+
+volumes:
+  pgdata:
